@@ -1,0 +1,5 @@
+{
+  "scenes": [
+    { "type": "titleText", "title": "Find your player", "description": "Search by position, skill or name and see each player's fit score.", "durationSeconds": 3 }
+  ]
+}

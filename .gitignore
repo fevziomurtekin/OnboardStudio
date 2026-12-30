@@ -1,0 +1,15 @@
+build/
+node_modules/
+.idea/
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.p8
+*.pem
+*service-account*.json
+*adminsdk*.json
+examples/**/out/
+.claude/settings.local.json
+.DS_Store

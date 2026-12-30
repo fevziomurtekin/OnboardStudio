@@ -1,0 +1,8 @@
+{
+  "background": "#0B3B5C",
+  "scenes": [
+    { "type": "titleImage", "title": "See your daily water goal at a glance", "image": "today.png", "durationSeconds": 3 },
+    { "type": "titleImage", "title": "Log every drink with one tap", "image": "add.png", "durationSeconds": 3 },
+    { "type": "titleImage", "title": "See your week in one chart", "image": "week.png", "durationSeconds": 3 }
+  ]
+}

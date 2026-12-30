@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Drop</title>
+<style>
+  body{margin:0;font-family:-apple-system,Helvetica,sans-serif;background:#F4F9FC;color:#0B3B5C}
+  section{display:none;padding:56px 24px}
+  h1{font-size:30px;margin:0 0 28px}
+  .ring{width:240px;height:240px;margin:20px auto;border-radius:50%;background:conic-gradient(#1C8ED6 0 62%,#D6EAF6 0);display:grid;place-items:center}
+  .ring div{width:190px;height:190px;border-radius:50%;background:#F4F9FC;display:grid;place-items:center;font-size:36px;font-weight:700}
+  .card{background:#fff;border-radius:18px;padding:22px;margin:14px 0;font-size:19px;display:flex;justify-content:space-between}
+  .card b{color:#1C8ED6}
+  .bars{display:flex;align-items:flex-end;gap:12px;height:320px}
+  .bars span{flex:1;background:#1C8ED6;border-radius:8px 8px 0 0}
+  .days{display:flex;gap:12px;margin-top:8px}.days i{flex:1;text-align:center;font-style:normal;font-size:13px}
+</style>
+<body>
+<section id="today"><h1>Today</h1><div class="ring"><div>1.55 L</div></div>
+  <div class="card"><span>Goal</span><b>2.5 L</b></div><div class="card"><span>Left</span><b>0.95 L</b></div></section>
+<section id="add"><h1>Add water</h1>
+  <div class="card"><span>Glass</span><b>+ 200 ml</b></div><div class="card"><span>Mug</span><b>+ 300 ml</b></div>
+  <div class="card"><span>Bottle</span><b>+ 500 ml</b></div><div class="card"><span>Flask</span><b>+ 750 ml</b></div></section>
+<section id="week"><h1>This week</h1>
+  <div class="bars"><span style="height:60%"></span><span style="height:82%"></span><span style="height:74%"></span><span style="height:95%"></span><span style="height:55%"></span><span style="height:88%"></span><span style="height:62%"></span></div>
+  <div class="days"><i>Mon</i><i>Tue</i><i>Wed</i><i>Thu</i><i>Fri</i><i>Sat</i><i>Sun</i></div>
+  <div class="card"><span>Daily average</span><b>1.85 L</b></div></section>
+<script>document.getElementById(location.hash.slice(1) || 'today').style.display='block'</script>
+</body></html>

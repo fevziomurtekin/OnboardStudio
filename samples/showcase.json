@@ -1,0 +1,10 @@
+{
+  "background": "#14123A",
+  "scenes": [
+    { "type": "brand", "title": "Cardling", "description": "Collect, compete and grow your deck.", "icon": "icon.png" },
+    { "type": "titleText", "title": "Collect your cards", "description": "Start with a free pack and build your first deck.", "visual": "cards" },
+    { "type": "titleText", "title": "Challenge a rival", "description": "Play a quick duel and see whose deck is stronger.", "visual": "duel" },
+    { "type": "titleText", "title": "Open new packs", "description": "Earn points with every win and unlock rare cards.", "visual": "reward" },
+    { "type": "brand", "title": "Ready to play?", "description": "Open your first pack.", "icon": "icon.png" }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "onboard-studio",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.ts\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "lottie-web": "5.13.0",
+    "opentype.js": "2.0.2",
+    "puppeteer-core": "26.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "typescript": "7.1.2"
+  },
+  "license": "MIT"
+}

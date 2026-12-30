@@ -1,0 +1,6 @@
+{
+  "scenes": [
+    { "type": "titleImage", "title": "Welcome! Let's get started", "image": "screen.png", "durationSeconds": 3 },
+    { "type": "titleImage", "title": "Track your progress on one screen", "image": "screen.png", "durationSeconds": 3 }
+  ]
+}

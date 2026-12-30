@@ -1,0 +1,19 @@
+#!/bin/sh
+# Makes the create-onboarding-assets skill available in every project:
+#   ~/.claude/skills  Claude Code (Cursor reads it too)
+#   ~/.agents/skills  Codex and Cursor
+# To uninstall, "rm" the links.
+set -eu
+unset CDPATH
+root=$(cd "$(dirname "$0")/.." && pwd -P)
+source="$root/.claude/skills/create-onboarding-assets"
+for dir in "$HOME/.claude/skills" "$HOME/.agents/skills"; do
+  target="$dir/create-onboarding-assets"
+  if [ -e "$target" ] || [ -L "$target" ]; then
+    echo "Already exists, left untouched: $target"
+    continue
+  fi
+  mkdir -p "$dir"
+  ln -s "$source" "$target"
+  echo "Installed: $target"
+done
